@@ -1,0 +1,57 @@
+<div class="app-container">
+
+  <header class="app-header">
+    <div class="brand">
+      <span class="brand-name">Qualitronix</span>
+      <span class="brand-module">Produtos</span>
+    </div>
+    <button class="back-btn" (click)="voltar()">← Voltar</button>
+  </header>
+
+  <main class="content">
+    <div class="card">
+
+      <h2 class="card-title">Produtos</h2>
+
+      <!-- CADASTRO -->
+      <div class="form">
+        <input
+          type="text"
+          placeholder="Nome do produto"
+          [(ngModel)]="novoProduto"
+        />
+        <button class="primary" (click)="cadastrar()">Cadastrar</button>
+      </div>
+
+      <!-- LISTA -->
+      <table class="table">
+        <tr>
+          <th>Nome</th>
+          <th>Código</th>
+          <th>Ações</th>
+        </tr>
+
+        <tr *ngFor="let p of produtos">
+          <td>
+            <span *ngIf="editandoId !== p.id">{{ p.nome }}</span>
+            <input
+              *ngIf="editandoId === p.id"
+              [(ngModel)]="nomeEdicao"
+            />
+          </td>
+
+          <td>{{ p.codigo }}</td>
+
+          <td class="acoes">
+            <button *ngIf="editandoId !== p.id" (click)="editar(p)">Editar</button>
+            <button *ngIf="editandoId === p.id" (click)="salvarEdicao(p.id)">Salvar</button>
+            <button *ngIf="editandoId === p.id" (click)="cancelar()">Cancelar</button>
+            <button class="danger" (click)="excluir(p.id)">Excluir</button>
+          </td>
+        </tr>
+      </table>
+
+    </div>
+  </main>
+
+</div>

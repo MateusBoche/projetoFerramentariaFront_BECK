@@ -1,0 +1,132 @@
+:root {
+  --header-blue: #2563eb;
+  --background: #f3f6fb;
+  --card-bg: #ffffff;
+  --border: #d1d5db;
+
+  --text-primary: #1f2937;
+  --text-secondary: #4b5563;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: 'Inter', 'Roboto', 'Segoe UI', sans-serif;
+}
+
+body {
+  margin: 0;
+  background-color: var(--background);
+  color: var(--text-primary);
+}
+
+.app-header {
+  background-color: #2563eb !important; /* força azul */
+  padding: 14px 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* BRAND */
+.brand {
+  display: flex;
+  flex-direction: column; /* um embaixo do outro */
+  line-height: 1.2;
+}
+
+.brand-name,
+.brand-module {
+  color: #000000; /* PRETO */
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* remove o separador visualmente */
+.brand-separator {
+  display: none;
+}
+
+/* BOTÃO ADMIN */
+.admin-btn {
+  background: transparent;
+  border: 1px solid #000000;
+  color: #000000;
+  padding: 6px 14px;
+  font-size: 13px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.admin-btn:hover {
+  background: rgba(0, 0, 0, 0.08);
+}
+
+/* ===== CONTEÚDO ===== */
+.content {
+  display: flex;
+  justify-content: center;
+  padding: 56px 16px;
+}
+
+/* ===== CARD ===== */
+.card {
+  background: var(--card-bg);
+  width: 100%;
+  max-width: 420px;
+  padding: 32px;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* ===== TEXTOS ===== */
+.card-title {
+  margin: 0 0 6px;
+  font-size: 20px;
+}
+
+.card-subtitle {
+  margin: 0 0 24px;
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+/* ===== INPUT ===== */
+.scan-input {
+  width: 100%;
+  padding: 14px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  outline: none;
+}
+
+.scan-input:focus {
+  border-color: #2563eb;
+}
+
+/* ===== STATUS ===== */
+.status {
+  margin-top: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.status-item {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+}
+
+.label {
+  color: var(--text-secondary);
+}
+
+.value {
+  font-weight: 600;
+  color: #9ca3af;
+}
+
+.value.active {
+  color: #2563eb;
+}

@@ -1,0 +1,57 @@
+<div class="app-container">
+
+  <!-- HEADER AZUL -->
+  <header class="app-header">
+    <div class="brand">
+      <span class="brand-name">Qualitronix</span>
+      <span class="brand-separator">|</span>
+      <span class="brand-module">Ferramentaria</span>
+    </div>
+  </header>
+
+  <main class="content">
+    <div class="card">
+
+      <h2 class="card-title">Login</h2>
+      <p class="card-subtitle">
+        Digite suas credenciais para acessar o sistema
+      </p>
+
+      <form (ngSubmit)="login()" #loginForm="ngForm">
+
+        <input
+          type="text"
+          name="usuario"
+          class="scan-input"
+          placeholder="Usuário"
+          [(ngModel)]="usuario"
+          required
+        />
+
+        <input
+          type="password"
+          name="senha"
+          class="scan-input"
+          placeholder="Senha"
+          [(ngModel)]="senha"
+          required
+        />
+
+        <button
+          type="submit"
+          class="admin-btn"
+          [disabled]="!loginForm.form.valid"
+        >
+          Entrar
+        </button>
+
+      </form>
+
+      <div *ngIf="erro" style="color: red; margin-top: 12px;">
+        Usuário ou senha inválidos
+      </div>
+
+    </div>
+  </main>
+
+</div>

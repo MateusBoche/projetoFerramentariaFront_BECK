@@ -1,0 +1,95 @@
+/* ===== HEADER ===== */
+.app-header {
+  background-color: #2563eb;
+  padding: 14px 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Título em duas linhas */
+.titulo-header {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+  margin: 0;
+}
+
+.titulo-header span {
+  font-size: 18px;
+  font-weight: 700;
+  color: #000000;
+}
+
+.titulo-header span:last-child {
+  font-size: 16px;
+}
+
+/* Ações do header */
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.usuario {
+  font-size: 14px;
+  font-weight: 500;
+  color: #000000;
+}
+
+/* Botão logout */
+.logout-btn {
+  background: transparent;
+  border: 1px solid #000000;
+  color: #000000;
+  padding: 6px 14px;
+  font-size: 13px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  background: rgba(0, 0, 0, 0.08);
+}
+
+/* ===== CONTEÚDO ===== */
+.dashboard-admin {
+  display: flex;
+  justify-content: center;
+  padding: 32px;
+}
+
+.cards-container {
+  display: grid;
+  grid-template-columns: repeat(2, 320px);
+  gap: 24px;
+}
+
+/* Cards */
+.card {
+  background-color: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 24px;
+  cursor: pointer;
+  text-align: left;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  border-color: #1976d2;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.card h2 {
+  margin: 0 0 8px;
+  font-size: 18px;
+  color: #1976d2;
+}
+
+.card p {
+  margin: 0;
+  font-size: 14px;
+  color: #555555;
+}

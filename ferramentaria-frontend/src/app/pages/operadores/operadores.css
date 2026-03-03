@@ -1,0 +1,95 @@
+:root {
+  --header-blue: #2563eb;
+  --background: #f3f6fb;
+  --card-bg: #ffffff;
+  --border: #d1d5db;
+  --text-primary: #1f2937;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: 'Inter', 'Roboto', 'Segoe UI', sans-serif;
+}
+
+body {
+  margin: 100px;
+  background-color: var(--background);
+  color: var(--text-primary);
+}
+
+/* HEADER */
+.app-header {
+  background-color: var(--header-blue);
+  padding: 14px 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand {
+  display: flex;
+  flex-direction: column;
+}
+
+.brand-name,
+.brand-module {
+  font-size: 16px;
+  font-weight: 600;
+  color: #000;
+}
+
+.back-btn {
+  background-color: #ccc;
+  border: none;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+/* CARD */
+.card {
+  background: #fff;
+  padding: 16px;
+  border-radius: 6px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+.card-title {
+  margin-bottom: 16px;
+}
+
+/* FORM */
+.form {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.form input {
+  flex: 1;
+  padding: 6px;
+}
+
+/* BOTÕES */
+button {
+  padding: 6px 12px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+}
+
+.primary {
+  background-color: #0d6efd;
+  color: #fff;
+  border: none;
+}
+
+/* TABELA */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th,
+.table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+}

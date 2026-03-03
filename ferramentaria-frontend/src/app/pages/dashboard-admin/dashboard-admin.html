@@ -1,0 +1,54 @@
+<header class="app-header" role="banner">
+  <h1 class="titulo-header">
+    <span>Dashboard</span>
+    <span>Produtos</span> <!-- alterado de Administrativo para Produtos -->
+  </h1>
+
+  <div class="header-actions">
+    <span class="usuario" aria-label="Usuário logado">
+      Administrador
+    </span>
+
+    <button
+      type="button"
+      class="logout-btn"
+      (click)="logout()"
+      aria-label="Sair do sistema">
+      Sair
+    </button>
+  </div>
+</header>
+
+<section
+  class="dashboard-admin"
+  aria-label="Dashboard de Produtos">
+
+  <div class="cards-container">
+
+    <button type="button" class="card" (click)="navegar('/op')">
+      <h2>Ordens de Produção</h2>
+      <p>Criar, editar, listar e imprimir OPs</p>
+    </button>
+
+    <button type="button" class="card" (click)="navegar('/maquinas')">
+      <h2>Máquinas</h2>
+      <p>Cadastro e gerenciamento</p>
+    </button>
+
+    <button type="button" class="card" (click)="navegar('/operadores')">
+      <h2>Operadores</h2>
+      <p>Cadastro e controle de acesso</p>
+    </button>
+
+    <button type="button" class="card" (click)="navegar('/produtos')">
+      <h2>Produtos</h2> <!-- novo card -->
+      <p>Cadastro, edição e controle de produtos</p>
+    </button>
+
+    <button type="button" class="card" (click)="navegar('/codigo-barras')">
+      <h2>Código de Barras</h2>
+      <p>Visualizar e imprimir códigos</p>
+    </button>
+
+  </div>
+</section>

@@ -1,0 +1,48 @@
+<div class="app-container">
+
+  <header class="app-header">
+    <div class="brand">
+      <span class="brand-name">Qualitronix</span>
+      <span class="brand-separator">|</span>
+      <span class="brand-module">Ferramentaria</span>
+    </div>
+
+    <button class="admin-btn" (click)="irLogin()">Admin</button>
+  </header>
+
+  <main class="content">
+    <div class="card">
+
+      <h2 class="card-title">Leitura de Código</h2>
+      <p class="card-subtitle">
+        Aproxime o leitor e bip o código correspondente
+      </p>
+
+      <input
+        type="text"
+        class="scan-input"
+        placeholder="Aguardando leitura..."
+        (keyup.enter)="onScan($event.target.value); $event.target.value=''"
+        autofocus
+      />
+
+      <div class="status">
+        <div class="status-item">
+          <span class="label">Operador</span>
+          <span class="value" [class.active]="operadorLogado">
+            {{ operadorLogado ? operadorCodigo : 'Não identificado' }}
+          </span>
+        </div>
+
+        <div class="status-item">
+          <span class="label">Ordem de Produção</span>
+          <span class="value" [class.active]="opIniciada">
+            {{ opIniciada ? opCodigo : 'Não iniciada' }}
+          </span>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+</div>

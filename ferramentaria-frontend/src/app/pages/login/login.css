@@ -1,0 +1,104 @@
+/* Reaproveitando header e estilo do ChaoFabrica */
+:root {
+  --header-blue: #2563eb;
+  --background: #f3f6fb;
+  --card-bg: #ffffff;
+  --border: #d1d5db;
+
+  --text-primary: #1f2937;
+  --text-secondary: #4b5563;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: 'Inter', 'Roboto', 'Segoe UI', sans-serif;
+}
+
+body {
+  margin: 0;
+  background-color: var(--background);
+  color: var(--text-primary);
+}
+
+.app-header {
+  background-color: #2563eb !important; /* força azul */
+  padding: 14px 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+
+.brand {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+
+.brand-name,
+.brand-module {
+  color: #000000; /* letras pretas */
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.brand-separator {
+  display: none;
+}
+
+.content {
+  display: flex;
+  justify-content: center;
+  padding: 56px 16px;
+}
+
+.card {
+  background: var(--card-bg);
+  width: 100%;
+  max-width: 420px;
+  padding: 32px;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.card-title {
+  margin: 0 0 6px;
+  font-size: 20px;
+}
+
+.card-subtitle {
+  margin: 0 0 24px;
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.scan-input {
+  width: 100%;
+  padding: 14px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  outline: none;
+  margin-bottom: 12px;
+}
+
+.scan-input:focus {
+  border-color: var(--header-blue);
+}
+
+.admin-btn {
+  width: 100%;
+  background: var(--header-blue);
+  border: none;
+  color: #131313;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+.admin-btn:hover {
+  background: #1e40af;
+}
